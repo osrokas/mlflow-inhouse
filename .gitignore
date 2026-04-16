@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# MLFlow
+mlflow.db
+mlartifacts
+
+# Environment variables
+.env
+
+# Artifacts
+assets
+
+# VS Code settings
+.vscode
+
+# UV
+uv.lock

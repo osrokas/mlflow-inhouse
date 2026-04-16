@@ -1,0 +1,13 @@
+[project]
+name = "mlflow-inhouse"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mlflow>=3.11.1",
+    "ollama>=0.6.1",
+    "openai>=2.31.0",
+    "pillow>=12.2.0",
+    "pillow-heif>=1.3.0",
+]
